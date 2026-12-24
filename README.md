@@ -27,8 +27,8 @@ Outside Claude, progress and notes are saved only in the current browser. Do not
 
 ## Accuracy
 
-Rates, 2027 rule changes, medical direction rules and payer policies were looked up on December 22, 2026. The Medicare pay law was rechecked on December 24. Base units, block and line codes, clinic visit billing and repayment timing come from standard practice and should be verified by a coding team.
+Rates, 2027 rule changes, medical direction rules and payer policies were looked up on December 22, 2026. Medicare rates, the pay law and the UnitedHealthcare policy were rechecked on December 24. Base units, block and line codes, clinic visit billing and repayment timing come from standard practice and should be verified by a coding team.
 
-Two items are unconfirmed: whether the temporary 2027 Medicare increase applies to the anesthesia rate, and how Medicare pays AD claims on very short cases.
+One item is unconfirmed: how Medicare pays AD claims on very short cases.
 
 This is education, not legal or billing advice.
